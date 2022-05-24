@@ -11,6 +11,7 @@ Every object must be defined using the ModObject tag. Additionally, all objects 
 <ModObject name="My fancy new mod">
 </ModObject>
 `
+
 When creating a purchasable object, you will simply need to add a price attribute to the tag. 
 
 `
@@ -79,4 +80,4 @@ If the object should be workable, then you should attach the workable tag. This 
 `
 
 The need tag applies to objects that fulfill a goblin's needs. For example, the default hunger need.
-<need type="hunger">10</need>
+`<need type="hunger">10</need>`
