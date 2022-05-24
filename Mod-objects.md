@@ -29,6 +29,8 @@ Any object that should be rendered should have a sprite, assign the location of 
 </ModObject>
 `
 
+The sprite tag also allows for dimension attributes for rendering purposes. For example you may use the `dimX="16"` attribute with the `dimY="32"` attribute to set the dimensions of the sprite to 16x32.
+
 If this is a growable, like a tree or flower, add the growable tag. Of course, if you do this, you will need more than one sprite in your sprite sheet.
 
 `
